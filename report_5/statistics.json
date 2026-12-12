@@ -1,0 +1,34 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 25,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 247.63999999999996,
+    "medianResTime" : 117.0,
+    "minResTime" : 84.0,
+    "maxResTime" : 884.0,
+    "pct1ResTime" : 572.4000000000001,
+    "pct2ResTime" : 797.8999999999999,
+    "pct3ResTime" : 884.0,
+    "throughput" : 2.5585917511001943,
+    "receivedKBytesPerSec" : 2519.6538825030702,
+    "sentKBytesPerSec" : 0.47473870381741884
+  },
+  "Головна auto.ria" : {
+    "transaction" : "Головна auto.ria",
+    "sampleCount" : 25,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 247.63999999999996,
+    "medianResTime" : 117.0,
+    "minResTime" : 84.0,
+    "maxResTime" : 884.0,
+    "pct1ResTime" : 572.4000000000001,
+    "pct2ResTime" : 797.8999999999999,
+    "pct3ResTime" : 884.0,
+    "throughput" : 2.5585917511001943,
+    "receivedKBytesPerSec" : 2519.6538825030702,
+    "sentKBytesPerSec" : 0.47473870381741884
+  }
+}
